@@ -1,0 +1,30 @@
+action_type: differential_drive
+rate_hz: 3
+sensor_needs: [image]
+controls_orientation: false
+goal_inputs: [pose, instruction]
+signals: [arrived]
+
+depends:
+  global_plan: false
+
+config:
+  device: auto
+  arrive_distance: 3.0
+  arrive_ticks: 2
+  max_linear: 0.3
+  max_angular: 0.3
+
+observations:
+  aliases: {}
+
+  datasources:
+    robot_pose:
+      type: RobotPoseTFGenerator
+      params: {}
+
+    camera:
+      type: sensor_msgs/Image
+      params:
+        sensor: image
+        output_size: [224, 224]

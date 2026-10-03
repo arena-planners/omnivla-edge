@@ -1,0 +1,5 @@
+files:
+  - repo: NHirose/omnivla-edge
+    filename: omnivla-edge.pth
+    dest: model/omnivla-edge.pth
+    sha256: f93b056f124380899fce3e087a5c2b41ce4d8c07e211daad52b6ebf02e80d04d
