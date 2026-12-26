@@ -55,5 +55,5 @@ leads to it.
 
 ## Notes
 
-- The text encoder is OpenAI CLIP ViT-B/32, downloaded by `clip.load` into `model/clip/` on first start (about 350 MB).
+- The text encoder is OpenAI CLIP ViT-B/32, declared in `weights.yaml` and fetched into `model/clip/` with the checkpoint (about 350 MB).
 - One step costs 120 to 220 ms on CPU (6-frame context, measured offline on a desktop CPU).
