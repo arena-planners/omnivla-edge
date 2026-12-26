@@ -5,7 +5,7 @@ description = "OmniVLA-edge planner adapter for arena_planners bridge."
 requires-python = ">=3.10"
 dependencies = [
     "arena_planners",
-    "torch>=2.8",
+    "torch>=2.8,<2.16",
     "torchvision",
     "efficientnet_pytorch",
     "clip",
